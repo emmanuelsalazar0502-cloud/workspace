@@ -1,0 +1,6 @@
+// 1.4
+let precio = "350";
+let precioNum = Number(precio) + 100;
+console.log("Paso 1 (número + 100):", precioNum);
+let precioTexto = String(precioNum) + " pesos colombianos";
+console.log("Paso 2 (string):", precioTexto);

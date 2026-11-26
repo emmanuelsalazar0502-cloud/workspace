@@ -1,0 +1,5 @@
+// 3.2
+let nombreP = "Ana";
+let edadP = 25;
+let ciudadP = "Medellín";
+console.log(`Hola, me llamo ${nombreP}, tengo ${edadP} años y soy de ${ciudadP}.`);

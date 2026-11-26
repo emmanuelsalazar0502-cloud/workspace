@@ -1,0 +1,9 @@
+// 2.4
+let contador = 10;
+console.log("Post-incremento (contador++):", contador++); // imprime 10, luego sube a 11
+console.log("Valor ahora:", contador);                      // 11
+console.log("Pre-incremento (++contador):", ++contador);    // sube a 12, luego imprime 12
+console.log("Post-decremento (contador--):", contador--);    // imprime 12, luego baja a 11
+console.log("Valor ahora:", contador);                       // 11
+console.log("Pre-decremento (--contador):", --contador);     // baja a 10, luego imprime 10
+// Prefijo: cambia el valor y luego lo usa. Sufijo: lo usa y luego lo cambia.

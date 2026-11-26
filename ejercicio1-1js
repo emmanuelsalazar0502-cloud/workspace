@@ -1,0 +1,7 @@
+// 1.1
+var nombre = "Emmanuel";
+let edad = 20;
+const ciudad = "Medellín";
+console.log("Nombre (var):", nombre);
+console.log("Edad (let):", edad);
+console.log("Ciudad (const):", ciudad);

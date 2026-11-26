@@ -1,0 +1,3 @@
+// 2.5
+let temperatura = 10;
+console.log(temperatura > 30 ? "Hace calor" : "Clima agradable");

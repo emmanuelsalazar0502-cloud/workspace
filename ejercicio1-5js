@@ -1,0 +1,13 @@
+// 1.5
+let x = 10;
+{
+  let y = 20;
+  console.log("Dentro del bloque:", x, y);
+}
+console.log("Fuera, x:", x);
+try {
+  console.log("Fuera, y:", y);
+} catch (e) {
+  console.log("Error con y:", e.message);
+}
+// y fue declarada con let dentro del bloque {}, por eso solo existe ahí (scope de bloque).
